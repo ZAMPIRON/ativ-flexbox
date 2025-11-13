@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.ultimas-postagens {
+  width: 90%;
+  max-width: 2000px;
+  margin: 40px auto;
+}
+
+.titulo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.titulo h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  padding-bottom: 4px;
+}
+
+.btn-todas {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.conteudo {
+  display: flex;
+  gap: 2rem;
+}
+
+.principais {
+  flex: 2;
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+.post img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.info {
+  margin-top: 10px;
+}
+
+.data {
+  font-size: 0.9rem;
+  color: gray;
+}
+
+.texto {
+  margin-top: 6px;
+  color: #555;
+}
+
+.laterais {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.mini-post {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.mini-post img {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.mini-post h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
