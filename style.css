@@ -15,11 +15,11 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 2rem;
+  margin-bottom: 32px;
 }
 
 .titulo h1 {
-  font-size: 1.8rem;
+  font-size: 29px;
   font-weight: 700;
   padding-bottom: 4px;
 }
@@ -35,14 +35,14 @@
 
 .conteudo {
   display: flex;
-  gap: 2rem;
+  gap: 32px;
 }
 
 .principais {
   flex: 2;
   display: flex;
   flex-direction: row;
-  gap: 2rem;
+  gap: 32px;
 }
 
 .post img {
@@ -55,7 +55,7 @@
 }
 
 .data {
-  font-size: 0.9rem;
+  font-size: 14px; 
   color: gray;
 }
 
@@ -68,13 +68,13 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 1.2rem;
+  gap: 19px;
 }
 
 .mini-post {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
+  gap: 13px;
 }
 
 .mini-post img {
@@ -85,6 +85,6 @@
 }
 
 .mini-post h4 {
-  font-size: 0.95rem;
+  font-size: 15px;
   font-weight: 600;
 }
